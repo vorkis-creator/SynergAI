@@ -1,0 +1,2 @@
+# SynergAI
+Virtual internship
